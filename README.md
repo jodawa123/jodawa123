@@ -54,7 +54,7 @@ Java web application deployed through cloud infrastructure demonstrating CI/CD a
 
 ## 📫 Connect With Me
 
-LinkedIn: [(add your link)  ](https://www.linkedin.com/in/jane-odawa-382457267/)
+LinkedIn: [(Click me)  ](https://www.linkedin.com/in/jane-odawa-382457267/)
 Email: odawajane@gmail.com
 
 ---
